@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/MiPrimerApp/bin/Debug/net8.0/MiPrimerApp
+/Users/cynthia/Desktop/MiPrimerApp/bin/Debug/net8.0/MiPrimerApp.deps.json
+/Users/cynthia/Desktop/MiPrimerApp/bin/Debug/net8.0/MiPrimerApp.runtimeconfig.json
+/Users/cynthia/Desktop/MiPrimerApp/bin/Debug/net8.0/MiPrimerApp.dll
+/Users/cynthia/Desktop/MiPrimerApp/bin/Debug/net8.0/MiPrimerApp.pdb
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.AssemblyInfo.cs
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.sourcelink.json
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.dll
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/refint/MiPrimerApp.dll
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.pdb
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/MiPrimerApp.genruntimeconfig.cache
+/Users/cynthia/Desktop/MiPrimerApp/obj/Debug/net8.0/ref/MiPrimerApp.dll

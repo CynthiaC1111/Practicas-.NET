@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/OperacionesBasicas/bin/Debug/net8.0/OperacionesBasicas
+/Users/cynthia/Desktop/OperacionesBasicas/bin/Debug/net8.0/OperacionesBasicas.deps.json
+/Users/cynthia/Desktop/OperacionesBasicas/bin/Debug/net8.0/OperacionesBasicas.runtimeconfig.json
+/Users/cynthia/Desktop/OperacionesBasicas/bin/Debug/net8.0/OperacionesBasicas.dll
+/Users/cynthia/Desktop/OperacionesBasicas/bin/Debug/net8.0/OperacionesBasicas.pdb
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.AssemblyInfo.cs
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.sourcelink.json
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.dll
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/refint/OperacionesBasicas.dll
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.pdb
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/OperacionesBasicas.genruntimeconfig.cache
+/Users/cynthia/Desktop/OperacionesBasicas/obj/Debug/net8.0/ref/OperacionesBasicas.dll

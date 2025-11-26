@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/NumerosPrimos/bin/Debug/net8.0/NumerosPrimos
+/Users/cynthia/Desktop/NumerosPrimos/bin/Debug/net8.0/NumerosPrimos.deps.json
+/Users/cynthia/Desktop/NumerosPrimos/bin/Debug/net8.0/NumerosPrimos.runtimeconfig.json
+/Users/cynthia/Desktop/NumerosPrimos/bin/Debug/net8.0/NumerosPrimos.dll
+/Users/cynthia/Desktop/NumerosPrimos/bin/Debug/net8.0/NumerosPrimos.pdb
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.AssemblyInfo.cs
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.sourcelink.json
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.dll
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/refint/NumerosPrimos.dll
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.pdb
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/NumerosPrimos.genruntimeconfig.cache
+/Users/cynthia/Desktop/NumerosPrimos/obj/Debug/net8.0/ref/NumerosPrimos.dll

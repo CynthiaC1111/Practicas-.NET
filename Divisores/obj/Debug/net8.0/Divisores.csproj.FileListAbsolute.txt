@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/Divisores/bin/Debug/net8.0/Divisores
+/Users/cynthia/Desktop/Divisores/bin/Debug/net8.0/Divisores.deps.json
+/Users/cynthia/Desktop/Divisores/bin/Debug/net8.0/Divisores.runtimeconfig.json
+/Users/cynthia/Desktop/Divisores/bin/Debug/net8.0/Divisores.dll
+/Users/cynthia/Desktop/Divisores/bin/Debug/net8.0/Divisores.pdb
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.AssemblyInfo.cs
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.sourcelink.json
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.dll
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/refint/Divisores.dll
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.pdb
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/Divisores.genruntimeconfig.cache
+/Users/cynthia/Desktop/Divisores/obj/Debug/net8.0/ref/Divisores.dll

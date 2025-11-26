@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/NumeroPerfecto/bin/Debug/net8.0/NumeroPerfecto
+/Users/cynthia/Desktop/NumeroPerfecto/bin/Debug/net8.0/NumeroPerfecto.deps.json
+/Users/cynthia/Desktop/NumeroPerfecto/bin/Debug/net8.0/NumeroPerfecto.runtimeconfig.json
+/Users/cynthia/Desktop/NumeroPerfecto/bin/Debug/net8.0/NumeroPerfecto.dll
+/Users/cynthia/Desktop/NumeroPerfecto/bin/Debug/net8.0/NumeroPerfecto.pdb
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.AssemblyInfo.cs
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.sourcelink.json
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.dll
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/refint/NumeroPerfecto.dll
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.pdb
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/NumeroPerfecto.genruntimeconfig.cache
+/Users/cynthia/Desktop/NumeroPerfecto/obj/Debug/net8.0/ref/NumeroPerfecto.dll

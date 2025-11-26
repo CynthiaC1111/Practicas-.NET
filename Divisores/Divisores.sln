@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Divisores", "Divisores.csproj", "{E55C51CF-A4F7-882A-CCBD-5D1CDDBFEAD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E55C51CF-A4F7-882A-CCBD-5D1CDDBFEAD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E55C51CF-A4F7-882A-CCBD-5D1CDDBFEAD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E55C51CF-A4F7-882A-CCBD-5D1CDDBFEAD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E55C51CF-A4F7-882A-CCBD-5D1CDDBFEAD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {724ADF99-17A4-4C7E-A5F3-2E66B25D9580}
+	EndGlobalSection
+EndGlobal

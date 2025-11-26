@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/EjercicioNumeros/bin/Debug/net8.0/EjercicioNumeros
+/Users/cynthia/Desktop/EjercicioNumeros/bin/Debug/net8.0/EjercicioNumeros.deps.json
+/Users/cynthia/Desktop/EjercicioNumeros/bin/Debug/net8.0/EjercicioNumeros.runtimeconfig.json
+/Users/cynthia/Desktop/EjercicioNumeros/bin/Debug/net8.0/EjercicioNumeros.dll
+/Users/cynthia/Desktop/EjercicioNumeros/bin/Debug/net8.0/EjercicioNumeros.pdb
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.AssemblyInfo.cs
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.sourcelink.json
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.dll
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/refint/EjercicioNumeros.dll
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.pdb
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/EjercicioNumeros.genruntimeconfig.cache
+/Users/cynthia/Desktop/EjercicioNumeros/obj/Debug/net8.0/ref/EjercicioNumeros.dll

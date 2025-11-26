@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/Arreglos/bin/Debug/net8.0/Arreglos
+/Users/cynthia/Desktop/Arreglos/bin/Debug/net8.0/Arreglos.deps.json
+/Users/cynthia/Desktop/Arreglos/bin/Debug/net8.0/Arreglos.runtimeconfig.json
+/Users/cynthia/Desktop/Arreglos/bin/Debug/net8.0/Arreglos.dll
+/Users/cynthia/Desktop/Arreglos/bin/Debug/net8.0/Arreglos.pdb
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.AssemblyInfo.cs
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.sourcelink.json
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.dll
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/refint/Arreglos.dll
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.pdb
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/Arreglos.genruntimeconfig.cache
+/Users/cynthia/Desktop/Arreglos/obj/Debug/net8.0/ref/Arreglos.dll

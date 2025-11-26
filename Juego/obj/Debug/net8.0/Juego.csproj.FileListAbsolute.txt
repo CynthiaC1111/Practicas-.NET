@@ -1,0 +1,15 @@
+/Users/cynthia/Desktop/Juego/bin/Debug/net8.0/Juego
+/Users/cynthia/Desktop/Juego/bin/Debug/net8.0/Juego.deps.json
+/Users/cynthia/Desktop/Juego/bin/Debug/net8.0/Juego.runtimeconfig.json
+/Users/cynthia/Desktop/Juego/bin/Debug/net8.0/Juego.dll
+/Users/cynthia/Desktop/Juego/bin/Debug/net8.0/Juego.pdb
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.AssemblyInfoInputs.cache
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.AssemblyInfo.cs
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.csproj.CoreCompileInputs.cache
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.sourcelink.json
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.dll
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/refint/Juego.dll
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.pdb
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/Juego.genruntimeconfig.cache
+/Users/cynthia/Desktop/Juego/obj/Debug/net8.0/ref/Juego.dll
